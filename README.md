@@ -1,42 +1,153 @@
-## Writeups Repository
+# Writeups
 
-Bienvenue dans le dépôt Writeups de R06U3 (ROGUE) !
-Ce dépôt contient tous mes writeups de machines et challenges issus de plateformes de cybersécurité, pour l'apprentissage et le perfectionnement en pentesting et sécurité offensive. 🛡️
+Bienvenue dans le dépôt **Writeups** de **R06U3 (ROGUE)** !
 
+Ce dépôt centralise mes writeups de machines, challenges et rooms résolus sur différentes plateformes de cybersécurité. L'objectif est de documenter ma progression, de partager mes méthodologies et de servir de support de révision pour le pentesting et la sécurité offensive. 🛡️
 
+> ⚠️ Tous les flags et informations sensibles sont **redacted**. Ce contenu est uniquement à but éducatif.
 
 ## Structure du dépôt
 
-Le dépôt est organisé par plateforme pour faciliter la navigation :  
-
-
-
+```text
 writeups/
-├── HTB/        🟢 Hack The Box
-├── THM/        🔵 TryHackMe
-└── RootMe/     🟠 RootMe
+│
+├── README.md
+├── CONTRIBUTING.md
+├── LICENSE
+│
+├── PortSwigger-Academy/
+│   ├── SQL-Injection/
+│   ├── Cross-Site-Scripting/
+│   ├── CSRF/
+│   ├── XXE/
+│   ├── SSRF/
+│   ├── Authentication/
+│   ├── Access-Control/
+│   ├── Path-Traversal/
+│   ├── File-Upload/
+│   ├── OS-Command-Injection/
+│   ├── Business-Logic/
+│   ├── Information-Disclosure/
+│   ├── API-Testing/
+│   └── Other/
+│
+├── HTB/
+│   ├── Machines/
+│   │   ├── Linux/
+│   │   ├── Windows/
+│   │   └── Other/
+│   ├── Challenges/
+│   │   ├── Web/
+│   │   ├── Pwn/
+│   │   ├── Crypto/
+│   │   ├── Forensics/
+│   │   ├── Reversing/
+│   │   ├── Misc/
+│   │   └── Hardware/
+│   ├── CTF/
+│   └── Sherlocks/
+│       ├── DFIR/
+│       ├── Threat-Hunting/
+│       ├── Malware-Analysis/
+│       ├── Log-Analysis/
+│       └── Other/
+│
+├── THM/
+│   ├── Advent-of-Cyber/
+│   ├── Rooms/
+│   ├── Learning-Paths/
+│   ├── SOC-Simulator/
+│   └── Threat-Hunting-Simulator/
+│
+├── Hackviser/
+│   ├── Web-Security/
+│   ├── Network-Security/
+│   ├── Linux/
+│   ├── Windows/
+│   └── Other/
+│
+├── BTLO/
+│   ├── DFIR/
+│   ├── Threat-Hunting/
+│   ├── Malware-Analysis/
+│   ├── Phishing/
+│   ├── Network-Analysis/
+│   ├── Log-Analysis/
+│   └── Other/
+│
+├── CyberDefenders/
+│   ├── DFIR/
+│   ├── Threat-Hunting/
+│   ├── Malware-Analysis/
+│   ├── Network-Forensics/
+│   ├── Memory-Forensics/
+│   ├── Email-Forensics/
+│   ├── Cloud-Forensics/
+│   └── Other/
+│
+├── pwn.college/
+│   ├── Program-Security/
+│   ├── System-Security/
+│   ├── Software-Exploitation/
+│   ├── Cryptography/
+│   ├── Reverse-Engineering/
+│   └── Other/
+│
+├── CryptoHack/
+│   ├── Introduction/
+│   ├── Mathematics/
+│   ├── Symmetric-Ciphers/
+│   ├── Public-Key-Cryptography/
+│   ├── RSA/
+│   ├── Elliptic-Curves/
+│   ├── Hash-Functions/
+│   └── Other/
+│
+└── CTF/
+    ├── 2026/
+    │   ├── ANCy-CTF/
+    │   ├── Competition-02/
+    │   └── Competition-03/
+    ├── 2027/
+    └── Other/
+```
 
+## Plateformes couvertes
 
+| Dossier | Plateforme | Contenu |
+| --- | --- | --- |
+| `PortSwigger-Academy/` | PortSwigger Web Security Academy | Labs web (injection, XSS, SSRF, etc.) |
+| `HTB/` | Hack The Box | Machines, challenges, CTF et Sherlocks |
+| `THM/` | TryHackMe | Rooms, paths, Advent of Cyber et simulations |
+| `Hackviser/` | Hackviser | Web, réseau, Linux et Windows |
+| `BTLO/` | Blue Team Labs Online | DFIR, threat hunting, phishing, etc. |
+| `CyberDefenders/` | CyberDefenders | Forensic (DFIR, réseau, mémoire, cloud, etc.) |
+| `pwn.college/` | pwn.college | Program security, exploitation, crypto, reversing |
+| `CryptoHack/` | CryptoHack | Cryptographie (RSA, ECC, hash, etc.) |
+| `CTF/` | Compétitions diverses | Writeups classés par année et événement |
 
-Chaque dossier contient des fichiers au format Markdown (.md) ou autres documents relatifs aux challenges résolus.  
- Les flags et informations sensibles sont redacted pour respecter l'éthique et la sécurité des plateformes.
+## Writeups disponibles
 
+- [Hack The Box — Cap](HTB/Machines/Linux/Cap_HTB.md)
+- [TryHackMe — Reversing ELF](THM/Rooms/Reversing_ELF_THM.md)
 
+## Conventions
 
-## Objectifs du dépôt
+- Chaque writeup est rédigé en **Markdown** (`.md`).
+- Un sous-dossier par machine, challenge ou room lorsque plusieurs fichiers sont nécessaires.
+- Les flags sont systématiquement remplacés par `REDACTED`.
+- La méthodologie, les commandes et les captures d'écran sont privilégiées pour faciliter la révision.
+- Les assets (images, scripts) sont stockés dans le dossier du writeup concerné.
 
-- Centraliser tous les writeups pour un apprentissage structuré   
-- Permettre une révision rapide des techniques utilisées pour chaque machine ou challenge   
-- Suivre la progression personnelle dans l'apprentissage de la cybersécurité offensive  
-- Partager des bonnes pratiques et méthodes d'exploitation, tout en respectant l'éthique 
+## Contribuer
 
+Les suggestions, corrections et améliorations sont les bienvenues.
+Merci de consulter [CONTRIBUTING.md](CONTRIBUTING.md) avant d'ouvrir une issue ou une pull request.
 
+## Licence
 
-## Bonnes pratiques
+Ce projet est distribué sous licence **MIT**. Voir [LICENSE](LICENSE) pour plus de détails.
 
-- Ne jamais partager les flags réels sur des plateformes publiques   
-- Annoter clairement chaque writeup avec la plateforme et le type de challenge   
-- Maintenir une structure cohérente pour faciliter la lecture et la navigation 
+## Disclaimer
 
-
-Ce dépôt est personnel et à usage éducatif. Il ne doit pas être utilisé pour des activités non autorisées 
+Ce dépôt est personnel et destiné exclusivement à un usage **éducatif** et à la préparation de certifications en sécurité offensive. Toute utilisation des techniques présentées sur des systèmes sans autorisation explicite est illégale et contraire à l'éthique.
