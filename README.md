@@ -109,6 +109,7 @@ writeups/
     │   ├── Competition-02/
     │   └── Competition-03/
     ├── 2027/
+    ├── ROPEmporium/
     └── Other/
 ```
 
@@ -128,8 +129,26 @@ writeups/
 
 ## Writeups disponibles
 
-- [Hack The Box — Cap](HTB/Machines/Linux/Cap.md)
-- [TryHackMe — Reversing ELF](THM/Rooms/Reversing_ELF_THM.md)
+### Hack The Box
+
+- [Machines — Cap](HTB/Machines/Linux/Cap.md)
+- [Machines — Chemistry](HTB/Machines/Linux/Chemistry.md)
+- [Challenges Web — Flag Command](HTB/Challenges/Web/Flag-Command.md)
+- [Challenges Reversing — SpookyPass](HTB/Challenges/Reversing/SpookyPass.md)
+- [Challenges Reversing — BehindTheScenes](HTB/Challenges/Reversing/BehindTheScenes.md)
+- [Challenges Pwn — Reg](HTB/Challenges/Pwn/Reg.md)
+- [Challenges Pwn — Space Pirate: Going Deeper](HTB/Challenges/Pwn/Space-Pirate-Going-Deeper.md)
+
+### TryHackMe
+
+- [Rooms — Reversing ELF](THM/Rooms/Reversing_ELF_THM.md)
+
+### CTF
+
+- [ROPEmporium — ret2win](CTF/ROPEmporium/ret2win.md)
+- [Index — PicoCTF](CTF/Other/PicoCTF.md)
+- [Index — PatriotCTF 2025](CTF/Other/PatriotCTF-2025.md)
+- [Index — NCTF 2025](CTF/Other/NCTF-2025.md)
 
 ## Conventions
 
