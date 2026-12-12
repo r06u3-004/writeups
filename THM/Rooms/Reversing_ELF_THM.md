@@ -1,4 +1,4 @@
-🛠️ TryHackMe - Reversing ELF Writeup
+TryHackMe - Reversing ELF Writeup
 
 Bienvenue dans ce writeup de la room Reversing ELF sur TryHackMe
 
@@ -140,13 +140,3 @@ Exemple Crackme8 :
 Access granted.
 flag{REDACTED}
 
-🧠 Leçons principales
-
-- strings pour extraire les chaînes cachées
-- Base64 pour mots de passe encodés
-- strcmp et strncmp pour comparer l’entrée à des valeurs codées
-- malloc et messages `"malloc failed"` pour la sécurité mémoire
-- gdb et ltrace pour l’analyse dynamique
-- conversions de valeurs et utilisation de menus ou arguments spécifiques
-
-Cette room est un excellent exercice pour apprendre le reverse engineering et le cracking de binaires ELF simples
