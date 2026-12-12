@@ -104,6 +104,8 @@ writeups/
 │   └── Other/
 │
 └── CTF/
+    ├── 2025/
+    │   └── CTF-NATIONAL-TOGO/
     ├── 2026/
     │   ├── ANCy-CTF/
     │   ├── Competition-02/
@@ -148,7 +150,7 @@ writeups/
 - [ROPEmporium — ret2win](CTF/ROPEmporium/ret2win.md)
 - [Index — PicoCTF](CTF/Other/PicoCTF.md)
 - [Index — PatriotCTF 2025](CTF/Other/PatriotCTF-2025.md)
-- [Index — NCTF 2025](CTF/Other/NCTF-2025.md)
+- [Index — NCTF 2025](CTF/2025/CTF-NATIONAL-TOGO/NCTF-2025.md)
 
 ## Conventions
 
