@@ -128,7 +128,7 @@ writeups/
 
 ## Writeups disponibles
 
-- [Hack The Box — Cap](HTB/Machines/Linux/Cap_HTB.md)
+- [Hack The Box — Cap](HTB/Machines/Linux/Cap.md)
 - [TryHackMe — Reversing ELF](THM/Rooms/Reversing_ELF_THM.md)
 
 ## Conventions
