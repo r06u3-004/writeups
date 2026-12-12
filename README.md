@@ -4,7 +4,7 @@ Bienvenue dans le dépôt **Writeups** de **R06U3 (ROGUE)** !
 
 Ce dépôt centralise mes writeups de machines, challenges et rooms résolus sur différentes plateformes de cybersécurité. L'objectif est de documenter ma progression, de partager mes méthodologies et de servir de support de révision pour le pentesting et la sécurité offensive. 🛡️
 
-> ⚠️ Tous les flags et informations sensibles sont **redacted**. Ce contenu est uniquement à but éducatif.
+>  Tous les flags et informations sensibles sont **redacted**. Ce contenu est uniquement à but éducatif.
 
 ## Structure du dépôt
 
