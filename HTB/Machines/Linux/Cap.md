@@ -71,7 +71,7 @@
     
     ![Capture 0](assets/capture-0.png)
     
-    On a des credentials FTP **nathan:Buck3tH4TF0RM3!**
+    On a des credentials FTP **nathan:[REDACTED]**
     
     Par FTP : 
     
